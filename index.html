@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Thelma — Happy New Year</title>
+<meta name="description" content="A little end-of-year celebration for Thelma, with love from Debola.">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 88% 6%,rgba(244,192,106,.35),transparent 34%),radial-gradient(circle at 6% 22%,rgba(169,52,71,.16),transparent 30%),#fff7ef;color:#3b222b;overflow-x:hidden}
+main{position:relative;z-index:2;max-width:680px;margin:0 auto;padding:40px 20px 48px}
+.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.eyebrow{text-align:center;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#a93447;margin:0 0 10px}
+h1{text-align:center;font-size:44px;line-height:1.08;margin:0;font-weight:700;text-wrap:balance}
+.sub{text-align:center;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:18px;color:#7a5561;margin:14px 0 0}
+.hero-heart{text-align:center;margin:14px 0 0;font-size:34px;line-height:1;color:#a93447;animation:beatFoot 1.8s ease-in-out infinite}
+.hero-in{animation:heroIn .8s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes heroIn{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+.sparkle{position:absolute;line-height:1;pointer-events:none;animation:sparkle 2.2s ease-in-out infinite}
+@keyframes sparkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0deg)}50%{opacity:1;transform:scale(1.3) rotate(35deg)}}
+.card{background:#fff;border:1px solid #f2c9b8;border-radius:24px;box-shadow:0 14px 36px rgba(122,63,74,.14);padding:28px 24px;margin-top:24px}
+@keyframes cardIn{from{opacity:0;transform:translateY(20px) scale(.95)}to{opacity:1;transform:none}}
+button{position:relative;overflow:hidden;min-height:54px;padding:0 28px;border:0;border-radius:999px;background:#a93447;color:#fff;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:17px;font-weight:800;cursor:pointer;box-shadow:0 8px 20px rgba(169,52,71,.35);animation:glow 2.4s ease-in-out infinite;transition:transform .25s cubic-bezier(.34,1.56,.64,1)}
+button::after{content:'';position:absolute;top:-20%;bottom:-20%;left:-30%;width:34%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:translateX(-140%) rotate(12deg);animation:shine 2.6s ease-in-out infinite}
+@keyframes shine{0%,55%{transform:translateX(-140%) rotate(12deg)}85%,100%{transform:translateX(420%) rotate(12deg)}}
+@keyframes glow{0%,100%{box-shadow:0 8px 20px rgba(169,52,71,.32)}50%{box-shadow:0 8px 28px rgba(169,52,71,.58)}}
+button:active{transform:scale(.96)}button:disabled{cursor:wait}
+button:focus-visible{outline:3px solid #9a5a12;outline-offset:3px}
+#falling{position:fixed;inset:0;height:100dvh;overflow:hidden;pointer-events:none;z-index:5}
+.fall-piece{position:absolute;top:-28px;line-height:1;opacity:.85;animation-name:fall;animation-timing-function:linear;animation-iteration-count:infinite;will-change:transform}
+.fall-piece.kind-2{width:7px;height:11px;border-radius:2px;background:currentColor}
+@keyframes fall{0%{transform:translate3d(0,-4vh,0) rotate(0deg)}50%{transform:translate3d(var(--sway,0px),52vh,0) rotate(180deg)}100%{transform:translate3d(calc(var(--sway,0px)*-1),104vh,0) rotate(360deg)}}
+.is-rose{color:#c93a52}.is-gold{color:#d9900f}.is-peach{color:#e0653a}
+.burst{position:absolute;left:50%;top:86px;width:0;height:0;pointer-events:none;z-index:7}
+.burst-piece{position:absolute;left:0;top:0;line-height:1;opacity:0;animation:burstFly 1s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes burstFly{0%{opacity:1;transform:translate(-50%,-50%) rotate(0deg) scale(.6)}70%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx,0px)),calc(-50% + var(--dy,0px))) rotate(var(--rot,0deg)) scale(1.05)}}
+.story-card p{font-size:18px;line-height:1.68;margin:0 0 16px}
+.story-card .pop{animation:popIn .65s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes popIn{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.story-title{margin-top:0}
+.story-highlight{font-weight:700;background:#fff0e4;border:1px solid #f2c9b8;border-radius:16px;padding:16px 18px}
+.story-card{background-image:radial-gradient(circle at 92% 0%,rgba(244,192,106,.28),transparent 46%),radial-gradient(circle at 0% 100%,rgba(201,58,82,.14),transparent 48%)}
+h2{font-size:27px;text-align:center;margin:32px 0 14px}
+.reveal{opacity:0;transform:translateY(26px) scale(.98);transition:opacity .7s ease,transform .7s cubic-bezier(.34,1.56,.64,1)}
+.reveal.is-visible{opacity:1;transform:none}
+.reminder{background:#fff0e4;border:1px solid #f2c9b8;border-radius:18px;padding:18px 20px;margin-bottom:12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.reminder:active{transform:scale(.98)}
+.reveal.is-visible .reminder{animation:cardIn .65s cubic-bezier(.34,1.56,.64,1) both}
+.reveal.is-visible .reminder:nth-child(3){animation-delay:.14s}
+.reveal.is-visible .reminder:nth-child(4){animation-delay:.28s}
+.reveal.is-visible .reminder:nth-child(5){animation-delay:.42s}
+.reveal.is-visible .reminder:nth-child(6){animation-delay:.56s}
+.reveal.is-visible .reminder:nth-child(7){animation-delay:.7s}
+.reminder-title{margin:0 0 6px;font-size:18px;font-weight:800;color:#a93447}
+.reminder p:last-child{margin:0;font-size:16px;line-height:1.55}
+.wishes{background:#fff;border:1px solid #f2c9b8;border-radius:24px;padding:24px 24px 10px;margin-top:28px;box-shadow:0 14px 36px rgba(122,63,74,.12)}
+.wishes ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.wishes li{font-size:17px;line-height:1.6;margin:0;background:#fff0e4;border:1px solid #f2c9b8;border-radius:16px;padding:16px 18px}
+.reveal.is-visible .wishes li{animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both}
+.reveal.is-visible .wishes li:nth-child(2){animation-delay:.12s}
+.reveal.is-visible .wishes li:nth-child(3){animation-delay:.24s}
+.reveal.is-visible .wishes li:nth-child(4){animation-delay:.36s}
+.reveal.is-visible .wishes li:nth-child(5){animation-delay:.48s}
+.reveal.is-visible .wishes li:nth-child(6){animation-delay:.6s}
+.reveal.is-visible .wishes li:nth-child(7){animation-delay:.72s}
+.reveal.is-visible .wishes li:nth-child(8){animation-delay:.84s}
+.hard-days{background:#fff0e4;border:1px solid #f2c9b8;border-radius:24px;padding:24px;margin-top:28px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.hard-days p{font-size:17px;line-height:1.65;margin:0 0 14px}
+.hard-days p:last-child{margin-bottom:0}
+.hard-line{font-weight:800;color:#a93447}
+.thanks{text-align:center;margin-top:28px}
+.thanks p{margin:0 auto;max-width:460px;font-size:17px;line-height:1.6}
+.thank-chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:14px 0 16px}
+.thank-chips span{padding:10px 16px;border-radius:999px;background:#fff0e4;border:1px solid #f2c9b8;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:16px;font-weight:700}
+.reveal.is-visible .thank-chips span{animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both}
+.reveal.is-visible .thank-chips span:nth-child(2){animation-delay:.12s}
+.reveal.is-visible .thank-chips span:nth-child(3){animation-delay:.24s}
+.reveal.is-visible .thank-chips span:nth-child(4){animation-delay:.36s}
+.reveal.is-visible .thank-chips span:nth-child(5){animation-delay:.48s}
+.reveal.is-visible .thank-chips span:nth-child(6){animation-delay:.6s}
+.closing-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.closing-actions .celebrate{margin-top:0}
+.heart-btn{background:#fff;color:#a93447;border-color:#fff;box-shadow:0 8px 20px rgba(169,52,71,.35)}
+.float-hearts{position:absolute;left:50%;bottom:120px;width:0;height:0;pointer-events:none;z-index:8}
+.float-heart{position:absolute;left:0;top:0;line-height:1;opacity:0;animation:floatUp 1.6s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes floatUp{0%{opacity:0;transform:translate(-50%,0) scale(.6)}15%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--rise-x,0px)),-190px) scale(1.15) rotate(10deg)}}
+.closing{text-align:center;margin-top:28px;position:relative;padding:28px 22px 26px;border-radius:24px;color:#fff;background:linear-gradient(150deg,#a93447 0%,#d95d39 55%,#d9900f 100%);box-shadow:0 14px 36px rgba(122,63,74,.18)}
+.happy{font-size:34px;font-weight:700;color:#fff;margin:0 0 14px;animation:cardIn .7s cubic-bezier(.34,1.56,.64,1) both}
+.closing p{font-size:18px;line-height:1.65}
+.from span{font-size:26px;font-weight:700}
+.note-tile{max-width:460px;margin:16px auto 0;padding:16px 18px;border-radius:16px;background:#fff0e4;border:1px solid #f2c9b8;color:#3b222b;font-size:16px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+.celebrate{min-height:50px;margin-top:22px;border:2px solid #fff;background:rgba(255,255,255,.14);color:#fff;animation:none;box-shadow:none}
+.celebrate::after{display:none}
+.celebrate:active{background:rgba(255,255,255,.28)}
+.foot{text-align:center;color:#a93447;letter-spacing:.4em;margin-top:30px}
+.foot span{display:inline-block;animation:beatFoot 1.8s ease-in-out infinite}
+.foot span:nth-child(2){animation-delay:.25s}.foot span:nth-child(3){animation-delay:.5s}
+@keyframes beatFoot{0%,100%{transform:scale(1)}18%{transform:scale(1.25)}36%{transform:scale(1)}52%{transform:scale(1.12)}}
+.hidden{display:none}
+
+#gate{position:fixed;inset:0;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 22px 32px;overflow-y:auto;background:radial-gradient(circle at 88% 6%,rgba(244,192,106,.35),transparent 34%),radial-gradient(circle at 6% 22%,rgba(169,52,71,.16),transparent 30%),#fff7ef;color:#3b222b;transition:opacity .65s ease,transform .65s cubic-bezier(.34,1.56,.64,1);animation:gateIn .7s cubic-bezier(.34,1.56,.64,1) both}
+#gate.is-leaving{opacity:0;transform:translateY(-18px) scale(.98);pointer-events:none}
+#gate .burst{top:56%}
+@keyframes gateIn{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+.gate-eyebrow{margin:0 0 12px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#a93447}
+.gate-title{margin:0;font-size:42px;line-height:1.08;font-weight:700;text-wrap:balance}
+.gate-sub{margin:16px 0 0;max-width:420px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:18px;line-height:1.55;color:#7a5561}
+.gate-btn{margin-top:26px;min-height:56px}
+.gate-hint{margin:16px 0 0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:15px;color:#7a5561}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.hero-chips span{padding:9px 14px;border-radius:999px;background:#fff0e4;border:1px solid #f2c9b8;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;font-size:15px;font-weight:700}
+.homegirl-line{font-weight:800;color:#fff;margin-top:14px}
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important}#falling,.burst,.float-hearts{display:none !important}.reveal{opacity:1 !important;transform:none !important}button:active{transform:none}}
+@media (max-width:480px){h1{font-size:38px}main{padding-top:32px}}
+</style>
+<noscript><style>.reveal{opacity:1 !important;transform:none !important}#gate{display:none}</style></noscript>
+</head>
+<body>
+<div id="falling" aria-hidden="true"></div>
+<div id="gate">
+<p class="gate-eyebrow">For my homegirl 🙂‍↔️🌸</p>
+<p class="gate-title">Heyyy Thelma 😹</p>
+<p class="gate-sub">It is Debola sha — I made you a small celebration. No boring formal thing, just real talk, gist, and good wishes for 2027.</p>
+<button type="button" id="enterBtn" class="gate-btn">Come in, og ♥</button>
+<p class="gate-hint">Tap, and let the confetti do its thing 🫶🏽</p>
+</div>
+<main>
+<p class="eyebrow hero-in">For Thelma · End of 2026 · My homegirl</p>
+<span class="sparkle" style="left:8%;top:70px;color:#9a5a12;font-size:20px" aria-hidden="true">✦</span>
+<span class="sparkle" style="right:10%;top:120px;color:#a93447;font-size:17px;animation-delay:.7s" aria-hidden="true">♥</span>
+<span class="sparkle" style="right:22%;top:36px;color:#d95d39;font-size:14px;animation-delay:1.3s" aria-hidden="true">✦</span>
+<span class="sparkle" style="left:14%;top:150px;color:#a93447;font-size:15px;animation-delay:.4s" aria-hidden="true">♥</span>
+<span class="sparkle" style="right:16%;top:190px;color:#9a5a12;font-size:19px;animation-delay:1s" aria-hidden="true">✦</span>
+<h1 class="hero-in" style="animation-delay:.12s">Happy New Year,<br>Thelma</h1>
+<p class="sub hero-in" style="animation-delay:.24s">My person, my og — a little celebration just for you, made with love from Debola. Real talk, no boring formalities.</p>
+<p class="hero-heart hero-in" style="animation-delay:.36s" aria-hidden="true">♥</p>
+<div class="hero-chips hero-in" style="animation-delay:.48s" aria-label="Things about us"><span>gist &amp; laughter 😹</span><span>side quests</span><span>food runs</span><span>heaven is the goal 😹</span><span>truth-telling, always</span></div>
+<div>
+<article class="card story-card">
+<h2 class="story-title pop" style="animation-delay:0s">Thank you for 2026</h2>
+<p class="pop" style="animation-delay:.09s">As this year comes to an end, I just wanted to slow down for a moment and say thank you — properly. Not a quick thank you, not a throwaway line, but a real one, from my heart, for everything you have been to me this year.</p>
+<p class="pop" style="animation-delay:.18s">Thank you for being you. Thank you for the talks, the laughter, the listening, and for the kindness you carry so naturally. You have a way of making ordinary conversations feel lighter, and of making people feel heard. That is a rare and beautiful thing — and I noticed it, more than once this year.</p>
+<p class="pop" style="animation-delay:.27s">Some people make a room warmer just by being in it. Some people can hear a small sentence and make it feel like somebody finally understands. You do that without even trying. Your presence is soft, steady, and real, and I hope you know how much that matters to the people around you.</p>
+<p class="pop" style="animation-delay:.36s">Thank you for listening — really listening — even when the words were small, tired, or hard to explain. Thank you for your patience, your sense of humor, and for not making simple things feel heavy. With you, even ordinary days have felt a little more bearable, and a lot more human.</p>
+<p class="pop" style="animation-delay:.45s">I know 2026 will not have been perfect for anybody. If some days were heavy, tiring, or quiet in a way that hurt, please know this: you made it through, and I am proud of you for that. You did your best with what each day gave you, you handled more than people saw, and you kept carrying yourself with grace. That counts for a lot. It really, truly does.</p>
+<p class="pop" style="animation-delay:.54s">I am grateful that our paths crossed this year. I do not take that for granted. Having you in my life has been one of the good, steady parts of my year — in the big moments, and just as much in the normal ones: a talk, a laugh, a check-in, a moment that would have passed quietly if you had not been part of it.</p>
+<p class="pop" style="animation-delay:.63s">I hope the new year gives you back even a little of the kindness you give so freely. I hope you feel celebrated out loud, rested without guilt, and loved in ways that are easy for you to believe. You deserve that. All of it.</p>
+<p class="story-highlight pop" style="animation-delay:.72s">So, as we say goodbye to 2026 — thank you for every moment, big and small, loud and quiet. Thank you for being part of my year in a way that mattered. My og, my homegirl — for real.</p>
+</article>
+<section>
+<div class="reveal">
+<h2>Things to remember</h2>
+<div class="reminder"><p class="reminder-title">You are appreciated</p><p>More than people always say out loud. I hope you never doubt that — not on good days, and especially not on hard ones.</p></div>
+<div class="reminder"><p class="reminder-title">You matter</p><p>Your presence makes a real difference to the people lucky enough to know you. It made a difference to me this year.</p></div>
+<div class="reminder"><p class="reminder-title">You deserve good things</p><p>Rest without guilt, peace without shrinking, and laughter that stays a while. Good things, kindly given — that is what I wish for you.</p></div>
+<div class="reminder"><p class="reminder-title">You are stronger than you think</p><p>Not because you never get tired, but because you keep going with a soft heart anyway. That is real strength.</p></div>
+<div class="reminder"><p class="reminder-title">You do not have to carry everything alone</p><p>Lean on the people who love you. Let yourself be cared for, the way you care for everyone else.</p></div>
+<div class="reminder"><p class="reminder-title">You are enough — as you are</p><p>New year, same wonderful you. You do not need to become someone else to be worthy of love, rest, or joy.</p></div>
+</div>
+</section>
+<div class="reveal">
+<section class="hard-days">
+<h2 style="margin-top:0">For the days that feel hard</h2>
+<p>If a day in 2027 feels heavy, please come back and read this again. Breathe. Rest when you need to. Talk to someone who loves you. You have survived every hard day so far, and you do not have to be strong in the loud way to be strong.</p>
+<p>Small steps count. Quiet courage counts. Choosing to try again tomorrow counts. I am proud of the person you are becoming, even in the moments you cannot see it yourself.</p>
+<p class="hard-line">You are valued. You are cared for. I am rooting for you — always. ♥</p>
+</section>
+</div>
+<div class="reveal">
+<section class="thanks">
+<h2>Thank you for</h2>
+<div class="thank-chips"><span>our gist &amp; laughter 😹</span><span>side quests together</span><span>the food runs</span><span>telling me the truth, always</span><span>being there when I cry 🫶🏽</span><span>just being you</span></div>
+<p>For all of it — and for the hundred small things nobody else would even notice — thank you.</p>
+</section>
+</div>
+<div class="reveal">
+<section class="wishes">
+<h2 style="margin-top:0">My wishes for your 2027</h2>
+<ul>
+<li>May your mind and heart know real peace.</li>
+<li>May you laugh often, and be surrounded by people who love you well.</li>
+<li>May your health and strength carry you gently through the year.</li>
+<li>May good doors open for you, and may you have the courage to walk through them.</li>
+<li>May you rest when you need to, and be proud of yourself — out loud, not just quietly.</li>
+<li>May you feel celebrated, not only appreciated in secret.</li>
+<li>May you believe the kind things people say about you.</li>
+<li>May we keep talking, laughing, and checking in — in 2027 too.</li>
+</ul>
+</section>
+</div>
+<div class="reveal">
+<article class="closing" id="closing">
+<p class="happy">Here's to you, Thelma</p>
+<div id="floatHearts" class="float-hearts" aria-hidden="true"></div>
+<p>I hope 2027 treats you gently, Thelma. I hope it brings you peace in the small moments, good news you have been waiting for, and reasons to laugh until your face hurts. I hope you get to celebrate yourself without needing a reason.</p>
+<p>Thank you for 2026. I am glad I got to share part of it with you, and I hope we share more of the next one too — the good days, the ordinary days, all of it. The talks, the laughter, the quiet check-ins: I would happily have more of every one.</p>
+<p>Whatever the new year holds, please carry this with you: you matter to me, your friendship has meant a lot, and I will be cheering for you in every season — busy days, quiet days, and all the ordinary days in between.</p>
+<p class="from">With love,<br><span>Debola</span></p>
+<p class="homegirl-line">Love you, ski 🫶🏽 — homegirl for life, no long talk.</p>
+<p class="note-tile">Whenever you need a reminder: you are valued, you are cared for, and I am rooting for you — always. 💌</p>
+<p class="note-tile">And yes — read this again whenever you need it. It will still be true. ♥</p>
+<div class="closing-actions">
+<button type="button" class="celebrate" id="celebrateBtn">♥ Celebrate again ♥</button>
+<button type="button" class="celebrate heart-btn" id="heartBtn">Send a heart ♥</button>
+</div>
+</article>
+</div>
+</div>
+<p class="foot" aria-hidden="true"><span>♥</span> <span>♥</span> <span>♥</span></p>
+</main>
+<script>
+(function(){
+var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var falling = document.getElementById('falling');
+if (!reduced && falling) {
+  for (var i = 0; i < 36; i++) {
+    var s = document.createElement('span');
+    s.className = 'fall-piece kind-' + (i % 3) + ' ' + (i % 3 === 0 ? 'is-rose' : i % 3 === 1 ? 'is-gold' : 'is-peach');
+    s.style.left = ((i * 41 + 7) % 97) + '%';
+    s.style.fontSize = (11 + (i % 4) * 2) + 'px';
+    s.style.animationDuration = (9 + (i % 8)) + 's';
+    s.style.animationDelay = (-((i * 1.73) % 11)) + 's';
+    s.style.setProperty('--sway', (((i * 29) % 61) - 30) + 'px');
+    s.textContent = i % 3 === 0 ? '♥' : i % 3 === 1 ? '✦' : '';
+    falling.appendChild(s);
+  }
+}
+function burst(container) {
+  if (reduced || !container) return;
+  var layer = document.createElement('div');
+  layer.className = 'burst';
+  layer.setAttribute('aria-hidden', 'true');
+  for (var i = 0; i < 42; i++) {
+    var angle = (i / 42) * Math.PI * 2 + (i % 3) * 0.18;
+    var dist = 110 + ((i * 53) % 170);
+    var p = document.createElement('span');
+    p.className = 'burst-piece ' + (i % 3 === 0 ? 'is-rose' : i % 3 === 1 ? 'is-gold' : 'is-peach');
+    p.style.fontSize = (12 + (i % 4) * 3) + 'px';
+    p.style.animationDelay = ((i % 6) * 0.03) + 's';
+    p.style.setProperty('--dx', Math.round(Math.cos(angle) * dist) + 'px');
+    p.style.setProperty('--dy', Math.round(Math.sin(angle) * dist * 0.72 - 26) + 'px');
+    p.style.setProperty('--rot', (((i * 47) % 360) - 180) + 'deg');
+    p.textContent = i % 3 === 0 ? '♥' : i % 3 === 1 ? '✦' : '●';
+    layer.appendChild(p);
+  }
+  container.appendChild(layer);
+  window.setTimeout(function(){ layer.remove(); }, 1150);
+}
+function initReveals() {
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function(el){ el.classList.add('is-visible'); });
+    return;
+  }
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if (entry.isIntersecting) { entry.target.classList.add('is-visible'); obs.unobserve(entry.target); }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+  items.forEach(function(el){ obs.observe(el); });
+}
+initReveals();
+function sendHearts() {
+  if (reduced) return;
+  var wrap = document.getElementById('floatHearts');
+  if (!wrap) return;
+  wrap.innerHTML = '';
+  for (var i = 0; i < 16; i++) {
+    var hs = document.createElement('span');
+    hs.className = 'float-heart ' + (i % 3 === 0 ? 'is-rose' : i % 3 === 1 ? 'is-gold' : 'is-peach');
+    hs.style.fontSize = (14 + (i % 3) * 4) + 'px';
+    hs.style.animationDelay = ((i % 6) * 0.06) + 's';
+    hs.style.setProperty('--rise-x', (((i * 47) % 141) - 70) + 'px');
+    hs.textContent = i % 4 === 0 ? '\u2726' : '\u2665';
+    wrap.appendChild(hs);
+  }
+  window.setTimeout(function(){ wrap.innerHTML = ''; }, 2200);
+}
+var gateBtn=document.getElementById('enterBtn');
+if(gateBtn){gateBtn.addEventListener('click',function(){var gate=document.getElementById('gate');burst(gate);if(gate){gate.classList.add('is-leaving');window.setTimeout(function(){gate.remove();},700);}});}
+document.getElementById('heartBtn').addEventListener('click', sendHearts);
+document.getElementById('celebrateBtn').addEventListener('click', function(){
+  burst(document.getElementById('closing'));
+});
+})();
+</script>
+</body>
+</html>
